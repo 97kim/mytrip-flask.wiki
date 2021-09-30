@@ -5,6 +5,7 @@
 <img src="https://img.shields.io/badge/CodePen-000000?style=plastic&logo=CodePen&logoColor=white"/></a>
 
 ### 🔗 라이브
+https://kimkj.shop/
 
 <br>
 
