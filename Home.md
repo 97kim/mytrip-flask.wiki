@@ -1,1 +1,3 @@
-Welcome to the myTrip wiki!
+myTrip
+여행어때
+
